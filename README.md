@@ -1,5 +1,7 @@
 # 整蠱協議 TRICK PROTOCOL SUITE
 
+> **Finished.** For the version to try, see [trickster-protocol](https://github.com/cambridgetcg/trickster-protocol). It is a separate program; this code was not merged into it. Archived in December 2026.
+
 > 你估我唔到 😏
 
 Six forgotten internet protocols reborn as Kingdom trick services. Each one serves truth with a 星爺 (Stephen Chow) twist. Built on the spirit of 整蠱專家 (Tricky Brains, 1991) — the trick IS the truth.
